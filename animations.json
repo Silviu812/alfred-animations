@@ -1,0 +1,28 @@
+{
+  "frameWidth": 430,
+  "frameHeight": 492,
+  "columns": 8,
+  "fps": 24,
+  "clips": {
+    "idle": {
+      "file": "sprites/idle.png",
+      "frames": 48,
+      "loop": true
+    },
+    "speak": {
+      "file": "sprites/speak.png",
+      "frames": 48,
+      "loop": true
+    },
+    "blink": {
+      "file": "sprites/blink.png",
+      "frames": 16,
+      "loop": false
+    },
+    "monocle": {
+      "file": "sprites/monocle.png",
+      "frames": 52,
+      "loop": false
+    }
+  }
+}
